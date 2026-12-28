@@ -34,7 +34,7 @@ use AppserverIo\Logger\LogMessage;
  * @link      http://github.com/appserver-io/logger
  * @link      http://www.appserver.io
  */
-class RotatingFileHandlerTest extends \PHPUnit_Framework_TestCase
+class RotatingFileHandlerTest extends \PHPUnit\Framework\TestCase
 {
 
     /**
@@ -91,7 +91,7 @@ class RotatingFileHandlerTest extends \PHPUnit_Framework_TestCase
      *
      * @return void
      */
-    public function setUp()
+    public function setUp(): void
     {
         // we need a handler
         $this->handler = new RotatingFileHandler(__DIR__ . self::TMP_DIR . self::TMP_FILE, LogLevel::DEBUG);
@@ -106,7 +106,7 @@ class RotatingFileHandlerTest extends \PHPUnit_Framework_TestCase
      *
      * @return void
      */
-    public function tearDown()
+    public function tearDown(): void
     {
         $files = scandir(__DIR__ . self::TMP_DIR);
         foreach ($files as $file) {

@@ -3,7 +3,8 @@
 	"description" : "Thread-Safe and PSR-3 compatible logger implementation.",
 	"homepage" : "https://github.com/appserver-io/logger",
 	"license" : "OSL-3.0",
-	"authors" : [{
+	"authors" : [
+		{
 			"name" : "Tim Wagner",
 			"email" : "tw@techdivision.com",
 			"homepage" : "http://www.techdivision.com",
@@ -11,11 +12,11 @@
 		}
 	],
 	"require" : {
-		"php" : ">=5.4.0",
+		"php" : ">=8.2",
 		"psr/log" : "*"
 	},
 	"require-dev" : {
-		"appserver-io/build" : "~1.0"
+		"phpunit/phpunit" : "^10.5"
 	},
 	"autoload" : {
 		"psr-0" : {
