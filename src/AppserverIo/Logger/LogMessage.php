@@ -33,6 +33,34 @@ class LogMessage implements LogMessageInterface
 {
 
     /**
+     * The id.
+     *
+     * @var mixed
+     */
+    protected $id;
+
+    /**
+     * The level.
+     *
+     * @var mixed
+     */
+    protected $level;
+
+    /**
+     * The message.
+     *
+     * @var mixed
+     */
+    protected $message;
+
+    /**
+     * The context.
+     *
+     * @var mixed
+     */
+    protected $context;
+
+    /**
      * Initializes the message with the necessary information.
      *
      * @param string $id      The unique-ID of the log message

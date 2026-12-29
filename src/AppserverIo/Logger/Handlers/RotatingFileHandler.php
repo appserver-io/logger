@@ -135,7 +135,7 @@ class RotatingFileHandler extends CustomFileHandler
 
         // get the values passed via constructor
         $this->originalLogFile = $logFile;
-        $this->maxFiles = (integer) $maxFiles;
+        $this->maxFiles = (int) $maxFiles;
 
         // also set the maximal size, but make sure we do not exceed the boundary
         if ($maxSize > RotatingFileHandler::MAX_FILE_SIZE || is_null($maxSize)) {

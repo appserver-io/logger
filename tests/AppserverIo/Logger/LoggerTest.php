@@ -32,7 +32,7 @@ use AppserverIo\Logger\Handlers\DummyHandler;
  * @link      http://github.com/appserver-io/logger
  * @link      http://www.appserver.io
  */
-class LoggerTest extends \PHPUnit_Framework_TestCase
+class LoggerTest extends \PHPUnit\Framework\TestCase
 {
 
     /**
@@ -54,7 +54,7 @@ class LoggerTest extends \PHPUnit_Framework_TestCase
      *
      * @return void
      */
-    public function setUp()
+    public function setUp(): void
     {
         $this->logger = new Logger(LoggerTest::CHANNEL_NAME);
     }
